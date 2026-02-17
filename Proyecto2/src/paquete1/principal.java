@@ -7,6 +7,9 @@ public class principal {
 		
 		System.out.print("Hola rama1");
 		System.out.print("Adios rama1");
+		
+		System.out.print("Hola rama2");
+		System.out.print("Adios rama2");
 	}
 	
 }
